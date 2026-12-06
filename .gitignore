@@ -1,0 +1,11 @@
+# Dumps SQL lourds et sauvegardes locales
+*.sql.gz
+*.bak
+backup_littoral_express.sql
+
+# Fichiers temporaires Office / OS / IDE
+~$*.docx
+~$*.xlsx
+.DS_Store
+Thumbs.db
+.vscode/
